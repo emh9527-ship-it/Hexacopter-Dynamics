@@ -86,6 +86,8 @@ The code writes numerical output to results/kinematics.csv, graphics to results/
 - docs/AI_USAGE.md — disclosure of tool use and representative prompts
 - requirements.txt — Python dependencies
 
+**Pack and Go archive:** [Download the complete SolidWorks ZIP](cad/Assem2.zip). This archive was uploaded by the student; verify it contains the assembly and all referenced `.SLDPRT` components before submission.
+
 **Native CAD note:** SolidWorks assembly files often need referenced SLDPRT files. The student should provide a SolidWorks Pack and Go ZIP or all referenced parts in cad/parts/ so that the assembly opens on a different machine.
 
 ## Conclusion
